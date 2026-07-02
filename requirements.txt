@@ -1,0 +1,10 @@
+aiogram
+aiohttp-socks
+openai
+pinecone
+langchain-core
+requests
+beautifulsoup4
+python-dotenv
+pytest
+pytest-asyncio
